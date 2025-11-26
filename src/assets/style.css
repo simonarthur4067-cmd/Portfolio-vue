@@ -1,0 +1,273 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-image: url("@/assets/fond.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+header {
+  color: rgb(255, 255, 255);
+  padding: 2rem;
+  margin: 0rem;
+  display: flex;
+}
+
+.logo {
+  width: 80px;
+  border-radius: 70%;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-left: 25px;
+}
+
+nav.navbar ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+nav.navbar li {
+  margin-right: 10px;
+}
+
+nav.navbar a {
+  padding: 14px 16px;
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  background-attachment: fixed;
+  border-radius: 8px;
+  display: inline-block;
+  position: relative;
+}
+
+nav.navbar a::after {
+  content: "";
+  position: absolute;
+  left: 25%;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: #ffffff;
+  transition: width 0.3s ease;
+}
+
+nav.navbar a:hover::after {
+  width: 50%;
+}
+
+a.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn .btn-icon {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+a.btn:hover,
+a.btn:focus {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.16);
+  background-color: #9f9b9b;
+}
+
+a.boutonn.indeed {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  text-decoration: none;
+  text-align: center;
+  margin-top: 10px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+a.boutonn.indeed:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.16);
+  background-color: #9f9b9b;
+}
+
+footer#Contact {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  text-align: center;
+  margin-top: 20px;
+  box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
+}
+
+footer#Contact ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 10px;
+  list-style: none;
+}
+
+#Accueil {
+  max-width: 2000px;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+hr {
+  border: none;
+  height: 3px;
+  background: linear-gradient(to right, transparent, #9f9b9b, transparent);
+  margin: 40px auto;
+  width: 80%;
+}
+
+section {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  margin: 5%;
+  list-style-type: none;
+  text-align: center;
+}
+
+section h2 {
+  text-align: center;
+}
+
+.separator {
+  display: flex;
+  align-items: flex-start;
+}
+
+.separator2 {
+  display: flex;
+  gap: 20px;
+}
+
+.left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 50%;
+}
+
+.right-column {
+  width: 50%;
+}
+
+#Technologie,
+#candidature,
+#adresse {
+  border-radius: 8px;
+  padding: 15px;
+  box-sizing: border-box;
+  list-style-type: none;
+}
+
+#adresse {
+  width: 100%;
+}
+
+#adresse iframe {
+  width: 100%;
+  height: 400px;
+}
+
+.icon {
+  height: 2em;
+  width: auto;
+  vertical-align: middle;
+}
+
+#Softskill {
+  text-align: center;
+}
+
+.softskill-icon,
+.softskill-text {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.softskill-text p {
+  width: 130px;
+}
+
+.softskill-icon {
+  gap: 130px;
+}
+
+.burger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: white;
+}
+
+#nav-link {
+  display: flex;
+}
+
+@media (max-width: 1024px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .separator,
+  .separator2 {
+    flex-direction: column;
+  }
+
+  .left-column,
+  .right-column {
+    width: 100%;
+  }
+
+  #Projets,
+  #Apropos {
+    width: 100%;
+  }
+
+  .burger {
+    display: block;
+  }
+
+  #nav-link {
+    display: none;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.8);
+    position: absolute;
+  }
+
+  #nav-link li {
+    margin: 10px 0;
+  }
+
+  #nav-link.open {
+    display: flex;
+  }
+}
